@@ -26,6 +26,7 @@ baut jede Gruppe ein vorzeigbares Material.
 | --- | --- |
 | `index.html` | Startseite des Pakets, verlinkt alles |
 | `1a_Keynote_Vormittag.html` | Einstiegsvortrag, 9 Folien, etwa 30 Minuten |
+| `1c_Einfuehrung_fobizz.html` | Einführung in fobizz mit Screenshots, 16 Folien, etwa 20 Minuten |
 | `1b_Keynote_Nachmittag.html` | Vortrag zur Materialerstellung, 10 Folien, etwa 30 Minuten |
 | `website/` | Teilnehmer-Website mit allen Arbeitsaufträgen |
 | `2_Ablaufplan.docx` | Tagesraster 08:30 bis 16:00 |
@@ -42,7 +43,7 @@ Browser. Pfeiltasten blättern, `S` zeigt die Sprechnotizen, `F` schaltet auf Vo
 ## Für einen anderen Termin anpassen
 
 Eingetragen sind der 30. September 2026 und das Gymnasium Odenthal. Beides steht an drei Stellen:
-in der Fußzeile der Website, auf der Titelfolie beider Vorträge und im Kopf des Ablaufplans.
+in der Fußzeile der Website, auf der Titelfolie der drei Vorträge und im Kopf des Ablaufplans.
 Alles andere im Paket ist schul- und datumsneutral.
 
 ## Didaktischer Kern
