@@ -40,13 +40,12 @@ baut jede Gruppe ein vorzeigbares Material.
 Die Vorträge sind einzelne HTML-Dateien mit eingebetteten Grafiken. Sie laufen offline in jedem
 Browser. Pfeiltasten blättern, `S` zeigt die Sprechnotizen, `F` schaltet auf Vollbild.
 
-## Impressum ausfüllen
+## Impressum
 
 `website/impressum.html` und `website/datenschutz.html` nennen die Medienberatung des
-Rheinisch-Bergischen Kreises im Auftrag der Bezirksregierung Köln. Name und Dienstanschrift sind
-eingetragen. Die dienstliche E-Mail-Adresse steht als orange markierter Platzhalter in beiden Dateien
-und muss vor dem Tag ergänzt werden. Die Schriften liegen lokal in `website/fonts/`, damit beim
-Aufruf keine Daten an Google gehen.
+Rheinisch-Bergischen Kreises im Auftrag der Bezirksregierung Köln, mit Name, Dienstanschrift und
+E-Mail der verantwortlichen Person. Für eine andere Person beide Dateien anpassen. Die Schriften
+liegen lokal in `website/fonts/`, damit beim Aufruf keine Daten an Google gehen.
 
 ## Für einen anderen Termin anpassen
 
