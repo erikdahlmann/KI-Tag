@@ -28,7 +28,7 @@ baut jede Gruppe ein vorzeigbares Material.
 | `1a_Keynote_Vormittag.html` | Einstiegsvortrag, 9 Folien, etwa 30 Minuten |
 | `1c_Einfuehrung_fobizz.html` | Einführung in fobizz mit Screenshots, 16 Folien, etwa 20 Minuten |
 | `1b_Keynote_Nachmittag.html` | Vortrag zur Materialerstellung, 10 Folien, etwa 30 Minuten |
-| `website/` | Teilnehmer-Website mit allen Arbeitsaufträgen |
+| `website/` | Teilnehmer-Website mit allen Arbeitsaufträgen, Impressum und Datenschutzerklärung |
 | `2_Ablaufplan.docx` | Tagesraster 08:30 bis 16:00 |
 | `3_Arbeitsauftrag_Vormittag.docx` | KI-Ping-Pong in fünf Schritten |
 | `4_Themen-Rezept_und_Beispiele.docx` | Fünf Kriterien, vier ausgearbeitete Beispiele |
@@ -39,6 +39,14 @@ baut jede Gruppe ein vorzeigbares Material.
 
 Die Vorträge sind einzelne HTML-Dateien mit eingebetteten Grafiken. Sie laufen offline in jedem
 Browser. Pfeiltasten blättern, `S` zeigt die Sprechnotizen, `F` schaltet auf Vollbild.
+
+## Impressum ausfüllen
+
+`website/impressum.html` und `website/datenschutz.html` nennen die Medienberatung des
+Rheinisch-Bergischen Kreises im Auftrag der Bezirksregierung Köln. Name, Dienstanschrift und
+E-Mail der verantwortlichen Person stehen als orange markierte Platzhalter in beiden Dateien und
+müssen vor dem Tag eingetragen werden. Die Schriften liegen lokal in `website/fonts/`, damit beim
+Aufruf keine Daten an Google gehen.
 
 ## Für einen anderen Termin anpassen
 
