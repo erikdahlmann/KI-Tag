@@ -43,9 +43,9 @@ Browser. Pfeiltasten blättern, `S` zeigt die Sprechnotizen, `F` schaltet auf Vo
 ## Impressum ausfüllen
 
 `website/impressum.html` und `website/datenschutz.html` nennen die Medienberatung des
-Rheinisch-Bergischen Kreises im Auftrag der Bezirksregierung Köln. Name, Dienstanschrift und
-E-Mail der verantwortlichen Person stehen als orange markierte Platzhalter in beiden Dateien und
-müssen vor dem Tag eingetragen werden. Die Schriften liegen lokal in `website/fonts/`, damit beim
+Rheinisch-Bergischen Kreises im Auftrag der Bezirksregierung Köln. Name und Dienstanschrift sind
+eingetragen. Die dienstliche E-Mail-Adresse steht als orange markierter Platzhalter in beiden Dateien
+und muss vor dem Tag ergänzt werden. Die Schriften liegen lokal in `website/fonts/`, damit beim
 Aufruf keine Daten an Google gehen.
 
 ## Für einen anderen Termin anpassen
