@@ -17,7 +17,7 @@ weil das die datenschutzkonforme Umgebung ist. Der Chatbot dort versteht nur Tex
 alle Szenarien im Paket ohne Foto und ohne Scan aus.
 
 **Nachmittag: KI für die eigene Arbeit.** Auf privaten Google-Konten. Weil keine Schülerdaten im
-Spiel sind, fallen die Beschränkungen vom Vormittag weg. Mit Gemini im Canvas-Modus und NotebookLM
+Spiel sind, fallen die Beschränkungen vom Vormittag weg. Mit Gemini im Canvas-Modus und Gemini Notebook (bis Juli 2026 NotebookLM)
 baut jede Gruppe ein vorzeigbares Material.
 
 ## Inhalt
@@ -34,7 +34,7 @@ baut jede Gruppe ein vorzeigbares Material.
 | `4_Themen-Rezept_und_Beispiele.docx` | Fünf Kriterien, vier ausgearbeitete Beispiele |
 | `5_System-Prompt-Baukasten.docx` | Vier Blöcke und fertige Guardrails |
 | `6_Arbeitsauftrag_Nachmittag.docx` | Drei Wege, ein Artefakt |
-| `7_Werkzeugkasten_Nachmittag.docx` | Gemini Canvas, NotebookLM, Text ohne Abtippen |
+| `7_Werkzeugkasten_Nachmittag.docx` | Gemini Canvas, Gemini Notebook, Text ohne Abtippen |
 | `8_Sammel-und-Reflexions-Template.docx` | Ergebnisraster und Reflexionsfragen |
 
 Die Vorträge sind einzelne HTML-Dateien mit eingebetteten Grafiken. Sie laufen offline in jedem
