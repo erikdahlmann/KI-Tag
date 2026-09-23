@@ -38,9 +38,8 @@ Nicht eingearbeitet: Notebooks direkt in der Gemini-App (seit April 2026, zuerst
 
 Nicht angefasst: System-Prompts, Guardrails, Kopiervorlagen, das Kernlehrplan-Zitat und Word 5 (dort keine Befunde, die eine Änderung brauchten).
 
-## D. Offene Punkte, die du entscheiden musst
+## D. Offene Punkte
 
-- **fobizz-Lizenzen:** Prüfen, ob alle Kolleginnen und Kollegen eigene KI-Assistenten und Klassenräume anlegen dürfen (Schullizenz).
 - **Am Tag vorher einmal ansehen:** Stift-Feld in den Studio-Formaten und Foto-Upload in Gemini Notebook. Beides ist nach Googles Angaben und Berichten so, aber die Oberfläche ändert sich schnell.
 
 ## E. Zweite Runde nach deiner Durchsicht
