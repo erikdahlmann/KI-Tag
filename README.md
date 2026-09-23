@@ -25,7 +25,7 @@ baut jede Gruppe ein vorzeigbares Material.
 | Datei | Was es ist |
 | --- | --- |
 | `index.html` | Startseite des Pakets, verlinkt alles |
-| `1a_Keynote_Vormittag.html` | Einstiegsvortrag, 9 Folien, etwa 30 Minuten |
+| `1a_Keynote_Vormittag.html` | Einstiegsvortrag, 9 Folien, etwa 20 Minuten |
 | `1c_Einfuehrung_fobizz.html` | Einführung in fobizz mit Screenshots, 16 Folien, etwa 20 Minuten |
 | `1b_Keynote_Nachmittag.html` | Vortrag zur Materialerstellung, 10 Folien, etwa 30 Minuten |
 | `website/` | Teilnehmer-Website mit allen Arbeitsaufträgen, Impressum und Datenschutzerklärung |
@@ -39,6 +39,11 @@ baut jede Gruppe ein vorzeigbares Material.
 
 Die Vorträge sind einzelne HTML-Dateien mit eingebetteten Grafiken. Sie laufen offline in jedem
 Browser. Pfeiltasten blättern, `S` zeigt die Sprechnotizen, `F` schaltet auf Vollbild.
+
+## Sammel-Board
+
+Die Ergebnisse beider Arbeitsphasen landen in einem Edumaps-Board. Der Link steht auf der Startseite der
+Website und in beiden Arbeitsaufträgen. Für einen anderen Termin dort austauschen.
 
 ## Impressum
 

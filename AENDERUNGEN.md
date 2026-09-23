@@ -40,9 +40,7 @@ Nicht angefasst: System-Prompts, Guardrails, Kopiervorlagen, das Kernlehrplan-Zi
 
 ## D. Offene Punkte, die du entscheiden musst
 
-- **Zeit am Morgen:** 08:30 bis 09:00 sind Ankommen und Einstiegsvortrag. Der Vortrag ist auf etwa 30 Minuten angelegt. Das passt nicht. Entweder früher anfangen oder den Vortrag auf 20 Minuten kürzen.
 - **fobizz-Lizenzen:** Prüfen, ob alle Kolleginnen und Kollegen eigene KI-Assistenten und Klassenräume anlegen dürfen (Schullizenz).
-- **Link zum Sammel-Board:** Wenn du ihn schon hast, kann er fest auf die Startseite.
 - **Am Tag vorher einmal ansehen:** Stift-Feld in den Studio-Formaten und Foto-Upload in Gemini Notebook. Beides ist nach Googles Angaben und Berichten so, aber die Oberfläche ändert sich schnell.
 
 ## E. Zweite Runde nach deiner Durchsicht
@@ -58,6 +56,11 @@ Nicht angefasst: System-Prompts, Guardrails, Kopiervorlagen, das Kernlehrplan-Zi
     - „Gemini Notebook: eure Quellen“: Bücherstapel, stark aufgehellt.
     Die Sprechnotiz der Welt-Folie sagt, dass die Fotos KI-generiert sind.
 29. Sprechnotiz der Welt-Folie: „Nicht Kür, sondern Pflicht“ gestrichen, passend zur Folie.
+
+## F. Dritte Runde
+
+30. **Vormittagsvortrag auf 20 Minuten:** Alle neun Folien bleiben. Jede Sprechnotiz beginnt mit ihrem Zeitanteil (1 + 3 + 3 + 2 + 3 + 2 + 3 + 1 + 2 = 20 Minuten) und ist gekürzt, von 723 auf etwa 500 Wörter. Das Video auf der Folie zum Verdummungspotential läuft nur noch, wenn Zeit bleibt. Ablaufplan: „Begrüßung (10 Min) und Einstiegsvortrag (20 Min)“. Paket-Startseite und README auf 20 Minuten.
+31. **Edumaps-Board verlinkt:** Startseite der Website, beide Arbeitsaufträge (Website und Word 3, 6), Datenschutzerklärung, Sprechnotiz der Schlussfolie Vormittag, README.
 
 ## Quellen
 
