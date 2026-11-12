@@ -4,7 +4,7 @@ Material für einen ganztägigen Fortbildungstag zum Thema künstliche Intellige
 Eingerichtet für den 30. September 2026 am Gymnasium Odenthal, aber ohne Aufwand auf andere
 Schulen und Termine übertragbar.
 
-**[Zum Paket](https://erikdahlmann.github.io/KI-Tag/)** · **[Teilnehmer-Website](https://erikdahlmann.github.io/KI-Tag/website/)**
+**[Zum Paket](https://dm-pkg.de/KI-Tag/)** · **[Teilnehmer-Website](https://dm-pkg.de/KI-Tag/website/)**
 
 ## Der Tag
 
